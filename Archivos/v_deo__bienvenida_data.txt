@@ -1,0 +1,21 @@
+METADATOS
+----------------------------------------
+Título: Vídeo. Bienvenida
+Descripción: Es un gusto verte en Agro Max
+ID: ddb0b426-ea65-4030-90ce-e109d4b2c8e9
+Fecha Creación: 19/12/2025, 1:46:02 a.m.
+Duración: 3 min
+
+CONTEXTO
+----------------------------------------
+Comunidad: Bovinos de carne
+Curso: Vídeo de bienvenida a plataforma
+Módulo: Bienvenido (a) 
+
+RESUMEN IA
+----------------------------------------
+Error al conectar con IA (api key o servicio). Se procedió a guardar solo la transcripción.
+
+TRANSCRIPCIÓN COMPLETA
+----------------------------------------
+que vale compare aquí rodo el sotecnista te presento mi nueva plataforma agromax aquí vas a encontrar cursos y comunidades de cómo ser ganaderos desde cero engordando ganado desde cero engordando peces desde cero criando gallinas para huevo desde cero yo voy a ser tu maestro y junto con otras personas más bien preparadas vamos a guiarte en este camino para que tú puedas formar tu propio emprendimiento tu propia engorda de peces de becerros de que crea de huevos desde cero y también próximamente vamos a tener comunidad de cómo sembrar cultivos diferentes cultivos desde cero aquí también vas a poder compartir todas tus experiencias que tengas y preguntarle a alguien más que también esté en este camino de la ganadería de la cucultura cómo le ha hecho cómo resultó este problema además de que van a tener sesiones en vivo conmigo o te agromax y se parte de la mejor comunidad de aprendizaje en el agro ámonos pero aprender más

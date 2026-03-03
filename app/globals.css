@@ -1,0 +1,298 @@
+@import "tailwindcss";
+
+/* Enable dark mode variant for Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Paleta del logo Agro Max: fondo menta, verde claro (A izquierda), verde oscuro (A derecha + punto) */
+  --logo-bg: #E8F5E9;
+  --logo-green-light: #66BB6A;
+  --logo-green-dark: #2E7D32;
+
+  /* Base: colores sólidos, sin transparencia */
+  --background: #ffffff;
+  --background-secondary: #E0F2E1;
+  --foreground: #0d3d12;
+  --foreground-muted: #1B5E20;
+
+  /* Superficies verdes sólidas (logo) */
+  --surface-green: #C8E6C9;
+  --surface-green-strong: #A5D6A7;
+
+  /* Borders */
+  --border: #81C784;
+  --border-hover: #66BB6A;
+
+  /* Primary = verde oscuro del logo (botones, acentos, texto destacado) */
+  --neon-blue: #2E7D32;
+  --neon-blue-glow: rgba(46, 125, 50, 0.25);
+  --neon-purple: #C8E6C9;
+  --neon-purple-glow: rgba(200, 230, 201, 0.6);
+
+  --primary: #2E7D32;
+  --primary-hover: #1B5E20;
+  --primary-glow: rgba(46, 125, 50, 0.2);
+
+  /* Status */
+  --success: #2E7D32;
+  --warning: #ca8a04;
+  --error: #c62828;
+
+  /* Card: blanco sólido */
+  --card: #ffffff;
+  --card-foreground: #0d3d12;
+
+  /* Sidebar: verde sólido del logo */
+  --sidebar-bg: #E0F2E1;
+  --sidebar-hover: #C8E6C9;
+  --sidebar-active: #A5D6A7;
+
+  /* Glassmorphism Variables */
+  --sidebar-glass-bg: rgba(224, 242, 225, 0.75);
+  /* Based on #E0F2E1 */
+  --sidebar-border-alpha: rgba(129, 199, 132, 0.3);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Semantic tokens (AgroConnect design system) */
+  --secondary: #43A047;
+  --secondary-foreground: #ffffff;
+  --accent: #66BB6A;
+  --accent-foreground: #ffffff;
+  --destructive: #c62828;
+  --destructive-foreground: #ffffff;
+  --muted: #E0F2E1;
+  --muted-foreground: #4a7c4f;
+  --ring: #2E7D32;
+  --input: #81C784;
+  --radius: 1rem;
+  --primary-foreground: #ffffff;
+
+  /* Status semantic tokens */
+  --status-draft: #ca8a04;
+  --status-draft-bg: #fef9c3;
+  --status-published: #2E7D32;
+  --status-published-bg: #dcfce7;
+  --status-archived: #6b7280;
+  --status-archived-bg: #f3f4f6;
+
+  /* Hook/highlight color */
+  --hook: #d97706;
+}
+
+/* Dark mode variables */
+.dark {
+  /* Paleta del logo Agro Max - ajustada para dark mode */
+  --logo-bg: #1a2f1a;
+  --logo-green-light: #81C784;
+  --logo-green-dark: #4CAF50;
+
+  /* Base: colores oscuros */
+  --background: #0d1f0d;
+  --background-secondary: #1a2f1a;
+  --foreground: #E8F5E9;
+  --foreground-muted: #A5D6A7;
+
+  /* Superficies verdes oscuras */
+  --surface-green: #2E4A2E;
+  --surface-green-strong: #3d6b3d;
+
+  /* Borders - más sutiles en dark mode */
+  --border: #2E4A2E;
+  --border-hover: #4CAF50;
+
+  /* Primary - verde más brillante para dark mode */
+  --neon-blue: #4CAF50;
+  --neon-blue-glow: rgba(76, 175, 80, 0.35);
+  --neon-purple: #81C784;
+  --neon-purple-glow: rgba(129, 199, 132, 0.4);
+
+  --primary: #4CAF50;
+  --primary-hover: #66BB6A;
+  --primary-glow: rgba(76, 175, 80, 0.3);
+
+  /* Status - ajustados para mejor contraste */
+  --success: #4CAF50;
+  --warning: #fbbf24;
+  --error: #ef4444;
+
+  /* Card: fondo oscuro */
+  --card: #1a2f1a;
+  --card-foreground: #E8F5E9;
+
+  /* Sidebar: verde oscuro */
+  --sidebar-bg: #1a2f1a;
+  --sidebar-hover: #2E4A2E;
+  --sidebar-active: #3d6b3d;
+
+  /* Glassmorphism Variables Dark */
+  --sidebar-glass-bg: rgba(26, 47, 26, 0.75);
+  /* Based on #1a2f1a */
+  --sidebar-border-alpha: rgba(76, 175, 80, 0.2);
+
+  --secondary: #66BB6A;
+  --secondary-foreground: #0d1f0d;
+  --accent: #81C784;
+  --accent-foreground: #0d1f0d;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --muted: #1a2f1a;
+  --muted-foreground: #81C784;
+  --ring: #4CAF50;
+  --input: #2E4A2E;
+  --primary-foreground: #0d1f0d;
+
+  --status-draft: #fbbf24;
+  --status-draft-bg: rgba(251, 191, 36, 0.15);
+  --status-published: #4CAF50;
+  --status-published-bg: rgba(76, 175, 80, 0.15);
+  --status-archived: #9ca3af;
+  --status-archived-bg: rgba(156, 163, 175, 0.15);
+
+  --hook: #fbbf24;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-neon-blue: var(--neon-blue);
+  --color-neon-purple: var(--neon-purple);
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-hover: var(--sidebar-hover);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-sidebar-glass: var(--sidebar-glass-bg);
+  --color-sidebar-border: var(--sidebar-border-alpha);
+  --ease-smooth: var(--ease-smooth);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-surface-green: var(--surface-green);
+  --color-surface-green-strong: var(--surface-green-strong);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Extended breakpoints for large screens */
+  --breakpoint-3xl: 1920px;
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-status-draft: var(--status-draft);
+  --color-status-draft-bg: var(--status-draft-bg);
+  --color-status-published: var(--status-published);
+  --color-status-published-bg: var(--status-published-bg);
+  --color-status-archived: var(--status-archived);
+  --color-status-archived-bg: var(--status-archived-bg);
+  --color-hook: var(--hook);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Neon glow effect for CTA buttons */
+.neon-glow {
+  box-shadow: 0 0 20px var(--neon-blue-glow),
+    0 0 40px var(--neon-blue-glow),
+    inset 0 0 10px var(--neon-blue-glow);
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 20px var(--neon-purple-glow),
+    0 0 40px var(--neon-purple-glow),
+    inset 0 0 10px var(--neon-purple-glow);
+}
+
+/* Glass: sólido para consistencia */
+.glass {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+/* Smooth theme transitions */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html * {
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Animation keyframes (AgroConnect design system) */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-in { animation: fadeIn 0.6s ease-out forwards; }
+.animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+.animate-slide-in-left { animation: slideInLeft 0.6s ease-out forwards; }
+.animate-slide-in-right { animation: slideInRight 0.6s ease-out forwards; }
+
+/* Mobile touch optimizations */
+@media (max-width: 767px) {
+  button, a, [role="button"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Scrollbar hide utility */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
